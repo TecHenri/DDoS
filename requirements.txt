@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────────────────────────
+#  CYB6033 – Détection DDoS par Deep Learning
+#  Fichier des dépendances Python
+#  Auteur : KOUASSI YAO HENRI | Hiver 2026
+# ─────────────────────────────────────────────────────────────────
+
+# ── Data manipulation ─────────────────────────────────────────────
+numpy==1.26.4
+pandas==2.2.2
+
+# ── Machine Learning ──────────────────────────────────────────────
+scikit-learn==1.4.2
+
+# ── Deep Learning ─────────────────────────────────────────────────
+tensorflow==2.16.1
+
+# ── Gradient Boosting (optionnel, utilisé dans le notebook) ───────
+xgboost==2.0.3
+
+# ── Visualisation ─────────────────────────────────────────────────
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# ── Jupyter / VSCode ──────────────────────────────────────────────
+jupyter==1.0.0
+notebook==7.2.1
+ipykernel==6.29.4
+ipywidgets==8.1.3
+
+# ── Utilitaires ───────────────────────────────────────────────────
+pytz==2024.1
